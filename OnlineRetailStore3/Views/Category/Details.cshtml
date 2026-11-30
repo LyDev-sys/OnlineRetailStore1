@@ -1,0 +1,42 @@
+﻿@model Category
+
+@{
+    ViewData["Title"] = "Category Details";
+}
+
+<h2>Category Details</h2>
+<hr />
+
+<dl class="row">
+    <dt class="col-sm-3">@Html.DisplayNameFor(model => model.CategoryName)</dt>
+    <dd class="col-sm-9">@Model.CategoryName</dd>
+
+    <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Description)</dt>
+    <dd class="col-sm-9">@(Model.Description ?? "N/A")</dd>
+
+    <dt class="col-sm-3">@Html.DisplayNameFor(model => model.IsActive)</dt>
+    <dd class="col-sm-9">@(Model.IsActive ? "Active" : "Inactive")</dd>
+
+    <dt class="col-sm-3">@Html.DisplayNameFor(model => model.CreatedAt)</dt>
+    <dd class="col-sm-9">@Model.CreatedAt.ToString("yyyy-MM-dd HH:mm")</dd>
+</dl>
+
+<h4 class="mt-4">Products in this Category</h4>
+@if (Model.Products != null && Model.Products.Any())
+{
+    <ul class="list-group mb-3">
+        @foreach (var product in Model.Products)
+        {
+            <li class="list-group-item">@product.ProductName</li>
+        }
+    </ul>
+}
+else
+{
+    <p class="text-muted">No products found in this category.</p>
+}
+
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.CategoryId" class="btn btn-warning">Edit</a>
+    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+</div>
