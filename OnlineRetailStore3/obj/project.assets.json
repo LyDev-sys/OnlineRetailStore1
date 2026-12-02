@@ -3155,11 +3155,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore3\\OnlineRetailStore3\\OnlineRetailStore3.csproj",
+      "projectUniqueName": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\OnlineRetailStore3.csproj",
       "projectName": "OnlineRetailStore3",
-      "projectPath": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore3\\OnlineRetailStore3\\OnlineRetailStore3.csproj",
+      "projectPath": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\OnlineRetailStore3.csproj",
       "packagesPath": "C:\\Users\\SEAVLY\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore3\\OnlineRetailStore3\\obj\\",
+      "outputPath": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
