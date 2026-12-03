@@ -10,7 +10,7 @@ namespace OnlineRetailStore3.Models
 
         public int RoleId { get; set; }
         [ForeignKey("RoleId")]
-        public Role Role { get; set; }
+        public Role? Role { get; set; }
 
         [Required, MaxLength(100)]
         public string FullName { get; set; }
@@ -22,15 +22,15 @@ namespace OnlineRetailStore3.Models
         public string PasswordHash { get; set; }
 
         [MaxLength(20)]
-        public string Phone { get; set; }
+        public string? Phone { get; set; }
 
         [MaxLength(255)]
-        public string Address { get; set; }
+        public string? Address { get; set; }
 
         public bool IsActive { get; set; } = true;
         public DateTime CreatedAt { get; set; } = DateTime.Now;
 
-        public Cart Cart { get; set; }
-        public ICollection<Order> Orders { get; set; }
+        public Cart? Cart { get; set; }
+        public ICollection<Order>? Orders { get; set; }
     }
 }

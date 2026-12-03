@@ -1,6 +1,7 @@
 wwwroot\css\site.css
 wwwroot\favicon.ico
 wwwroot\images\851e9fe1-9944-4e3f-8d1b-fcf5dcca2e64.jpg
+wwwroot\images\9e1ce37a-5f89-44a7-9b50-0619ee3bdd2b.jpg
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
