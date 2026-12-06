@@ -19,7 +19,7 @@ namespace OnlineRetailStore3.Controllers
         // GET: User
         public async Task<IActionResult> Index()
         {
-            var users = await _context.Users.ToListAsync();
+            var users = await _context.Users.Include(u => u.Role).ToListAsync();
             return View(users);
         }
 
@@ -56,6 +56,14 @@ namespace OnlineRetailStore3.Controllers
                 var passwordHasher = new PasswordHasher<User>();
                 user.PasswordHash = passwordHasher.HashPassword(user, user.PasswordHash);
                 _context.Add(user);
+                await _context.SaveChangesAsync();
+
+                var cart = new Cart
+                {
+                    UserId = user.UserId,
+                    CreatedAt = DateTime.Now
+                };
+                _context.Carts.Add(cart);
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));
             }

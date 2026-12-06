@@ -1,0 +1,39 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card shadow-sm">
+                <div class="card-header bg-primary text-white text-center">
+                    <h4 class="mb-0">ចូលប្រើប្រាស់ (Login)</h4>
+                </div>
+                <div class="card-body p-4">
+                    <form asp-action="Login" method="post">
+                        <!-- បង្ហាញសារ Error ប្រសិនបើ Login មិនត្រឹមត្រូវ -->
+                        <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">អ៊ីមែល (Email)</label>
+                            <input type="email" name="email" id="email" class="form-control" placeholder="បញ្ចូលអ៊ីមែលរបស់អ្នក" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="password" class="form-label">ពាក្យសម្ងាត់ (Password)</label>
+                            <input type="password" name="password" id="password" class="form-control" placeholder="បញ្ចូលពាក្យសម្ងាត់" required />
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary">ចូលគណនី</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="card-footer text-center">
+                    <span>មិនទាន់មានគណនីមែនទេ? </span>
+                    <a asp-action="Register" class="text-decoration-none">ចុះឈ្មោះទីនេះ</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

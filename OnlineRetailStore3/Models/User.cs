@@ -8,7 +8,7 @@ namespace OnlineRetailStore3.Models
         [Key]
         public int UserId { get; set; }
 
-        public int RoleId { get; set; }
+        public int RoleId { get; set; } = 3; // Default role is Customer (RoleId = 3)
         [ForeignKey("RoleId")]
         public Role? Role { get; set; }
 
