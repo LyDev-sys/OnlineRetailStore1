@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OnlineRetailStore3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+520bd25b9e53a0d8f1bbe058668fbf4a9dcdf653")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0fd038e38d4e9944cee68e02ae973c2a94aaad40")]
 [assembly: System.Reflection.AssemblyProductAttribute("OnlineRetailStore3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OnlineRetailStore3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

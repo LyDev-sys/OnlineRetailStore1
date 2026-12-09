@@ -55,11 +55,29 @@ public class AccountController : Controller
     public IActionResult Register() => View();
 
     [HttpPost]
-    public async Task<IActionResult> Register(User user, string password)
+    public async Task<IActionResult> Register(User user, string password, string fullname, string email, string phone)
     {
-        // កំណត់សិទ្ធិលំនាំដើមជា Customer (RoleId = 3 ឧទាហរណ៍)
-        user.RoleId = 3;
-        user.PasswordHash = password; // គួរធ្វើ Hash Password មុនរក្សាទុកក្នុង Production
+        var existingUser = await _context.Users.FirstOrDefaultAsync(u => u.Email == email);
+        if (existingUser != null)
+        {
+            ModelState.AddModelError(string.Empty, "អ៊ីមែលនេះត្រូវបានប្រើប្រាស់រួចហើយ (Email Already Taken)");
+            return View();
+        }else if (string.IsNullOrEmpty(password) || password.Length < 6)
+        {
+            ModelState.AddModelError(string.Empty, "ពាក្យសម្ងាត់ត្រូវមានយ៉ាងហោចណាស់ 6 តួអក្សរ (Password must be at least 6 characters)");
+            return View();
+        }
+
+        // កំណត់សិទ្ធិលំនាំដើមជា Customer (RoleId = 4 ឧទាហរណ៍)
+        user.RoleId = 4;
+        string hashedPassword = _passwordHasher.HashPassword(user, password);
+        user.PasswordHash = hashedPassword;
+        //user.PasswordHash = password; // គួរធ្វើ Hash Password មុនរក្សាទុកក្នុង Production
+        user.FullName = fullname;
+        user.Email = email;
+        user.Phone = phone;
+        user.IsActive = true;
+        user.CreatedAt = DateTime.Now;
 
         _context.Users.Add(user);
         await _context.SaveChangesAsync();

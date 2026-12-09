@@ -1,0 +1,62 @@
+﻿@model OnlineRetailStore3.Models.User
+
+@{
+    ViewData["Title"] = "ចុះឈ្មោះគណនីថ្មី (Register)";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5">
+            <div class="card shadow-sm">
+                <div class="card-header bg-primary text-white text-center">
+                    <h4 class="mb-0">ចុះឈ្មោះគណនីថ្មី</h4>
+                </div>
+                <div class="card-body p-4">
+                    <!-- ត្រូវប្រាកដថា asp-controller ត្រូវនឹងឈ្មោះ Controller របស់អ្នក (ឧ. Account) -->
+                    <form asp-action="Register" method="post">
+                        @Html.AntiForgeryToken()
+
+                        <!-- ឈ្មោះពេញ (ត្រូវនឹង string fullname) -->
+                        <div class="mb-3">
+                            <label for="fullname" class="form-label">ឈ្មោះពេញ (Full Name)</label>
+                            <input type="text" class="form-control" id="fullname" name="fullname" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក" required />
+                        </div>
+
+                        <!-- អ៊ីមែល (ត្រូវនឹង string email) -->
+                        <div class="mb-3">
+                            <label for="email" class="form-label">អ៊ីមែល (Email)</label>
+                            <input type="email" class="form-control" id="email" name="email" placeholder="example@email.com" required />
+                        </div>
+
+                        <!-- លេខទូរស័ព្ទ (ត្រូវនឹង string phone) -->
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">លេខទូរស័ព្ទ (Phone Number)</label>
+                            <input type="tel" class="form-control" id="phone" name="phone" placeholder="012 345 678" required />
+                        </div>
+
+                        <!-- ពាក្យសម្ងាត់ (ត្រូវនឹង string password) -->
+                        <div class="mb-3">
+                            <label for="password" class="form-label">ពាក្យសម្ងាត់ (Password)</label>
+                            <input type="password" class="form-control" id="password" name="password" placeholder="បញ្ចូលពាក្យសម្ងាត់" required />
+                        </div>
+
+                        <!-- ប្រសិនបើ Model User មាន Field ផ្សេងទៀតដូចជា Username អ្នកអាចបន្ថែមនៅទីនេះ -->
+                        @* 
+                        <div class="mb-3">
+                            <label asp-for="Username" class="form-label">ឈ្មោះគណនី (Username)</label>
+                            <input asp-for="Username" class="form-control" required />
+                        </div> 
+                        *@
+
+                        <div class="d-grid gap-2 mt-4">
+                            <button type="submit" class="btn btn-primary">ចុះឈ្មោះ (Register)</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="card-footer text-center">
+                    <small>មានគណនីរួចហើយមែនទេ? <a asp-action="Login">ចូលប្រើប្រាស់ទីនេះ</a></small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
