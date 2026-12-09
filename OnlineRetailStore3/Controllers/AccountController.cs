@@ -34,7 +34,7 @@ public class AccountController : Controller
                 {
                     return RedirectToAction("Index", "Category");
                 }
-                return RedirectToAction("Index", "Home");
+                return RedirectToAction("Index", "CustomerHome");
             }
             else
             {
@@ -55,14 +55,15 @@ public class AccountController : Controller
     public IActionResult Register() => View();
 
     [HttpPost]
-    public async Task<IActionResult> Register(User user, string password, string fullname, string email, string phone)
+    public async Task<IActionResult> Register(User user)
     {
-        var existingUser = await _context.Users.FirstOrDefaultAsync(u => u.Email == email);
+        var existingUser = await _context.Users.FirstOrDefaultAsync(u => u.Email == user.Email);
         if (existingUser != null)
         {
             ModelState.AddModelError(string.Empty, "អ៊ីមែលនេះត្រូវបានប្រើប្រាស់រួចហើយ (Email Already Taken)");
             return View();
-        }else if (string.IsNullOrEmpty(password) || password.Length < 6)
+        }
+        if (string.IsNullOrEmpty(user.PasswordHash) || user.PasswordHash.Length < 6)
         {
             ModelState.AddModelError(string.Empty, "ពាក្យសម្ងាត់ត្រូវមានយ៉ាងហោចណាស់ 6 តួអក្សរ (Password must be at least 6 characters)");
             return View();
@@ -70,16 +71,28 @@ public class AccountController : Controller
 
         // កំណត់សិទ្ធិលំនាំដើមជា Customer (RoleId = 4 ឧទាហរណ៍)
         user.RoleId = 4;
-        string hashedPassword = _passwordHasher.HashPassword(user, password);
-        user.PasswordHash = hashedPassword;
-        //user.PasswordHash = password; // គួរធ្វើ Hash Password មុនរក្សាទុកក្នុង Production
-        user.FullName = fullname;
-        user.Email = email;
-        user.Phone = phone;
+        user.PasswordHash = _passwordHasher.HashPassword(user, user.PasswordHash);
+        //string hashedPassword = _passwordHasher.HashPassword(user, password);
+        //user.PasswordHash = hashedPassword;
+        ////user.PasswordHash = password; // គួរធ្វើ Hash Password មុនរក្សាទុកក្នុង Production
+        ////user.FullName = fullname;
+        //user.Email = email;
+        //user.Phone = phone;
         user.IsActive = true;
         user.CreatedAt = DateTime.Now;
 
         _context.Users.Add(user);
+        await _context.SaveChangesAsync();
+        //create a new cart for the user
+
+        var cart = new Cart
+        {
+            UserId = user.UserId,
+            CreatedAt = DateTime.Now
+        };
+
+        
+        _context.Carts.Add(cart);
         await _context.SaveChangesAsync();
 
         return RedirectToAction("Login");

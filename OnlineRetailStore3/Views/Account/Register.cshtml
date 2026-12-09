@@ -16,28 +16,30 @@
                     <form asp-action="Register" method="post">
                         @Html.AntiForgeryToken()
 
+                        <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
                         <!-- ឈ្មោះពេញ (ត្រូវនឹង string fullname) -->
                         <div class="mb-3">
-                            <label for="fullname" class="form-label">ឈ្មោះពេញ (Full Name)</label>
-                            <input type="text" class="form-control" id="fullname" name="fullname" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក" required />
+                            <label asp-for="FullName" class="form-label">ឈ្មោះពេញ (Full Name)</label>
+                            <input asp-for="FullName" class="form-control" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក" required />
                         </div>
 
                         <!-- អ៊ីមែល (ត្រូវនឹង string email) -->
                         <div class="mb-3">
-                            <label for="email" class="form-label">អ៊ីមែល (Email)</label>
-                            <input type="email" class="form-control" id="email" name="email" placeholder="example@email.com" required />
+                            <label asp-for="Email" class="form-label">អ៊ីមែល (Email)</label>
+                            <input asp-for="Email" class="form-control" placeholder="example@email.com" required />
                         </div>
 
                         <!-- លេខទូរស័ព្ទ (ត្រូវនឹង string phone) -->
                         <div class="mb-3">
-                            <label for="phone" class="form-label">លេខទូរស័ព្ទ (Phone Number)</label>
-                            <input type="tel" class="form-control" id="phone" name="phone" placeholder="012 345 678" required />
+                            <label asp-for="Phone" class="form-label">លេខទូរស័ព្ទ (Phone Number)</label>
+                            <input asp-for="Phone" class="form-control" placeholder="012 345 678" required />
                         </div>
 
                         <!-- ពាក្យសម្ងាត់ (ត្រូវនឹង string password) -->
                         <div class="mb-3">
-                            <label for="password" class="form-label">ពាក្យសម្ងាត់ (Password)</label>
-                            <input type="password" class="form-control" id="password" name="password" placeholder="បញ្ចូលពាក្យសម្ងាត់" required />
+                            <label asp-for="PasswordHash" class="form-label">ពាក្យសម្ងាត់ (Password)</label>
+                            <input asp-for="PasswordHash" class="form-control" placeholder="បញ្ចូលពាក្យសម្ងាត់" required />
                         </div>
 
                         <!-- ប្រសិនបើ Model User មាន Field ផ្សេងទៀតដូចជា Username អ្នកអាចបន្ថែមនៅទីនេះ -->
