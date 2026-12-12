@@ -101,7 +101,7 @@ namespace OnlineRetailStore3.Migrations
 
                     b.HasIndex("ProductId");
 
-                    b.ToTable("CartItem");
+                    b.ToTable("CartItems");
                 });
 
             modelBuilder.Entity("OnlineRetailStore3.Models.Order", b =>

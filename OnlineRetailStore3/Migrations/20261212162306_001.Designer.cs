@@ -12,8 +12,8 @@ using OnlineRetailStore3.Data;
 namespace OnlineRetailStore3.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20261205153551_Second")]
-    partial class Second
+    [Migration("20261212162306_001")]
+    partial class _001
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -104,7 +104,7 @@ namespace OnlineRetailStore3.Migrations
 
                     b.HasIndex("ProductId");
 
-                    b.ToTable("CartItem");
+                    b.ToTable("CartItems");
                 });
 
             modelBuilder.Entity("OnlineRetailStore3.Models.Order", b =>

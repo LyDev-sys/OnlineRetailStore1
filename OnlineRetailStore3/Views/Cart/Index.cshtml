@@ -1,0 +1,101 @@
+﻿@model OnlineRetailStore3.Models.Cart
+
+@{
+    ViewData["Title"] = "កន្ត្រកទំនិញ (Shopping Cart)";
+    decimal grandTotal = Model?.CartItems?.Sum(item => item.TotalPrice) ?? 0;
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">កន្ត្រកទំនិញរបស់អ្នក</h2>
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-warning alert-dismissible fade show" role="alert">
+            @TempData["Error"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    @if (Model != null && Model.CartItems != null && Model.CartItems.Any())
+    {
+        <div class="table-responsive">
+            <table class="table table-bordered table-hover align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>ផលិតផល (Product)</th>
+                        <th class="text-end">តម្លៃរាយ (Unit Price)</th>
+                        <th class="text-center" style="width: 170px;">ចំនួន (Quantity)</th>
+                        <th class="text-end">តម្លៃសរុប (Total Price)</th>
+                        <th class="text-center">សកម្មភាព (Action)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.CartItems)
+                    {
+                        <tr>
+                            <td>
+                                <div class="d-flex align-items-center">
+                                    @if (!string.IsNullOrEmpty(item.Product?.ImageUrl))
+                                    {
+                                        <img src="@item.Product.ImageUrl" alt="@item.Product.ProductName" class="rounded me-3" style="width: 60px; height: 60px; object-fit: cover;" />
+                                    }
+                                    <div>
+                                        <strong class="d-block">@item.Product?.ProductName</strong>
+                                        <small class="text-muted">ស្តុកនៅសល់: @item.Product?.StockQuantity</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-end">
+                                $@item.UnitPrice.ToString("N2")
+                            </td>
+                            <td class="text-center">
+                                <form asp-controller="Cart" asp-action="UpdateQuantity" method="post" class="d-flex justify-content-center">
+                                    <input type="hidden" name="cartItemId" value="@item.CartItemId" />
+                                    <input type="number" name="quantity" value="@item.Quantity" min="1" max="@item.Product?.StockQuantity" class="form-control form-control-sm text-center me-1" style="width: 70px;" />
+                                    <button type="submit" class="btn btn-sm btn-outline-primary">កែប្រែ</button>
+                                </form>
+                            </td>
+                            <td class="text-end fw-bold">
+                                $@item.TotalPrice.ToString("N2")
+                            </td>
+                            <td class="text-center">
+                                <form asp-controller="Cart" asp-action="RemoveItem" method="post">
+                                    <input type="hidden" name="cartItemId" value="@item.CartItemId" />
+                                    <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('តើអ្នកពិតជាចង់លុបទំនិញនេះមែនទេ?');">
+                                        លុបចេញ
+                                    </button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+                <tfoot>
+                    <tr class="table-light">
+                        <td colspan="3" class="text-end fw-bold fs-5">សរុបរួមទាំងអស់ (Grand Total):</td>
+                        <td class="text-end fw-bold fs-5 text-success">$@grandTotal.ToString("N2")</td>
+                        <td></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+
+        <div class="d-flex justify-content-between mt-3">
+            <a asp-controller="Product" asp-action="Index" class="btn btn-secondary">
+                &larr; បន្តការទិញទំនិញ
+            </a>
+            <a asp-controller="Order" asp-action="Checkout" class="btn btn-success btn-lg">
+                បន្តទៅការទូទាត់ប្រាក់ (Checkout) &rarr;
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-info text-center p-5">
+            <h4>មិនមានទំនិញនៅក្នុងកន្ត្រកទេ!</h4>
+            <p class="mb-3">សូមជ្រើសរើសទំនិញដែលអ្នកពេញចិត្តដាក់ចូលក្នុងកន្ត្រក។</p>
+            <a asp-controller="Product" asp-action="Index" class="btn btn-primary">
+                ទៅកាន់ទំព័រផលិតផល
+            </a>
+        </div>
+    }
+</div>

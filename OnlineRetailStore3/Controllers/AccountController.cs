@@ -32,9 +32,9 @@ public class AccountController : Controller
                 // បញ្ជាក់ការ Login (អាចប្រើ ASP.NET Core Identity ឬ Cookie Authentication តាមតម្រូវការ)
                 if (user.Role.RoleName == "Admin")
                 {
-                    return RedirectToAction("Index", "Category");
+                    return RedirectToAction("Index", "Category", new { userId = user.UserId });
                 }
-                return RedirectToAction("Index", "CustomerHome");
+                return RedirectToAction("Index", "CustomerHome", new { userId = user.UserId });
             }
             else
             {
@@ -70,14 +70,8 @@ public class AccountController : Controller
         }
 
         // កំណត់សិទ្ធិលំនាំដើមជា Customer (RoleId = 4 ឧទាហរណ៍)
-        user.RoleId = 4;
+        user.RoleId = 2;
         user.PasswordHash = _passwordHasher.HashPassword(user, user.PasswordHash);
-        //string hashedPassword = _passwordHasher.HashPassword(user, password);
-        //user.PasswordHash = hashedPassword;
-        ////user.PasswordHash = password; // គួរធ្វើ Hash Password មុនរក្សាទុកក្នុង Production
-        ////user.FullName = fullname;
-        //user.Email = email;
-        //user.Phone = phone;
         user.IsActive = true;
         user.CreatedAt = DateTime.Now;
 

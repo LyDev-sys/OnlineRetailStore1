@@ -1,6 +1,7 @@
 ﻿@model IEnumerable<Product>
 
 @{
+    var userId = Context.Request.Query["userId"];
     ViewData["Title"] = "បញ្ជីទំនិញ";
 }
 
@@ -69,7 +70,23 @@
                                 </div>
 
                                 <!-- Form សម្រាប់ Add to Cart -->
+
+
                                 <form asp-controller="Cart" asp-action="AddToCart" method="post">
+                                    
+                                    <input type="hidden" name="userId" value="@userId" />
+                                    <input type="hidden" name="productId" value="@item.ProductId" />
+                                    <input type="hidden" name="quantity" value="2" />
+                                    <input type="hidden" name="unitPrice" value="@item.Price" />
+                                 
+                                    <button type="submit" class="btn btn-primary btn-sm">បញ្ចូលក្នុងកន្ត្រក</button>
+                                </form>
+
+
+
+
+                                <form asp-controller="Cart" asp-action="AddToCart" method="post">
+                                    <input type="hidden" name="userId" value="@ViewBag.UserId" />
                                     <input type="hidden" name="productId" value="@item.ProductId" />
                                     <div class="input-group">
                                         <input type="number" name="quantity" value="1" min="1" max="@item.StockQuantity"
