@@ -68,7 +68,7 @@ namespace OnlineRetailStore3.Controllers
 
         // 3. កែប្រែចំនួនទំនិញក្នុងកន្ត្រក (POST: /Cart/UpdateQuantity)
         [HttpPost]
-        public async Task<IActionResult> UpdateQuantity(int cartItemId, int quantity)
+        public async Task<IActionResult> UpdateQuantity(int cartItemId, int quantity, int userId)
         {
             var cartItem = await _context.CartItems
                 .Include(ci => ci.Product)
@@ -95,12 +95,12 @@ namespace OnlineRetailStore3.Controllers
                 await _context.SaveChangesAsync();
             }
 
-            return RedirectToAction("Index");
+            return RedirectToAction("Index", new{userId});
         }
 
         // 4. លុបទំនិញចេញពីកន្ត្រក (POST: /Cart/RemoveItem)
         [HttpPost]
-        public async Task<IActionResult> RemoveItem(int cartItemId)
+        public async Task<IActionResult> RemoveItem(int cartItemId, int userId)
         {
             var cartItem = await _context.CartItems.FindAsync(cartItemId);
             if (cartItem != null)
@@ -109,7 +109,12 @@ namespace OnlineRetailStore3.Controllers
                 await _context.SaveChangesAsync();
             }
 
-            return RedirectToAction("Index");
+            return RedirectToAction("Index", new {userId});
+        }
+
+        public IActionResult ReturnToCustomerHome(int userId)
+        {
+            return RedirectToAction("Index", "CustomerHome", new{userId});
         }
     }
 }

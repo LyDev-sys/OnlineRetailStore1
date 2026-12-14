@@ -1,42 +1,34 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\",
+  "WorkspaceRootPath": "G:\\OnlineRetailStore1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|c:\\users\\seavly\\desktop\\onlineretailstore1\\onlineretailstore3\\views\\customerhome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|g:\\onlineretailstore1\\onlineretailstore3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|solutionrelative:onlineretailstore3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|g:\\onlineretailstore1\\onlineretailstore3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|solutionrelative:onlineretailstore3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|g:\\onlineretailstore1\\onlineretailstore3\\views\\customerhome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|solutionrelative:onlineretailstore3\\views\\customerhome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|c:\\users\\seavly\\desktop\\onlineretailstore1\\onlineretailstore3\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|solutionrelative:onlineretailstore3\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|g:\\onlineretailstore1\\onlineretailstore3\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|solutionrelative:onlineretailstore3\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|c:\\users\\seavly\\desktop\\onlineretailstore1\\onlineretailstore3\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|g:\\onlineretailstore1\\onlineretailstore3\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|solutionrelative:onlineretailstore3\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\Migrations\\20261212162306_001.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OnlineRetailStore3\\Migrations\\20261212162306_001.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|g:\\onlineretailstore1\\onlineretailstore3\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|solutionrelative:onlineretailstore3\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/OnlineRetailStore3Db/True/SqlTable/dbo.CartItems.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/OnlineRetailStore3Db/True/SqlTable/dbo.Carts.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/OnlineRetailStore3Db/True/SqlTable/dbo.Users.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|c:\\users\\seavly\\desktop\\onlineretailstore1\\onlineretailstore3\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|solutionrelative:onlineretailstore3\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|c:\\users\\seavly\\desktop\\onlineretailstore1\\onlineretailstore3\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|solutionrelative:onlineretailstore3\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/OnlineRetailStore3Db/True/SqlTable/dbo.CartItem.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+      "AbsoluteMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|g:\\onlineretailstore1\\onlineretailstore3\\controllers\\customerhomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28E32A01-FB2D-0F79-992A-72DB3CEC3198}|OnlineRetailStore3\\OnlineRetailStore3.csproj|solutionrelative:onlineretailstore3\\controllers\\customerhomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,123 +38,109 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "dbo.CartItems [Data]",
-              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/OnlineRetailStore3Db/True/SqlTable/dbo.CartItems.sql",
-              "ToolTip": "dbo.CartItems [Data]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-12-12T16:30:55.015Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:749017605:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "20261212162306_001.cs",
-              "DocumentMoniker": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\Migrations\\20261212162306_001.cs",
-              "RelativeDocumentMoniker": "OnlineRetailStore3\\Migrations\\20261212162306_001.cs",
-              "ToolTip": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\Migrations\\20261212162306_001.cs",
-              "RelativeToolTip": "OnlineRetailStore3\\Migrations\\20261212162306_001.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T16:23:06.927Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CartController.cs",
-              "DocumentMoniker": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\Controllers\\CartController.cs",
-              "RelativeDocumentMoniker": "OnlineRetailStore3\\Controllers\\CartController.cs",
-              "ToolTip": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\Controllers\\CartController.cs",
-              "RelativeToolTip": "OnlineRetailStore3\\Controllers\\CartController.cs",
-              "ViewState": "AgIAAC4AAAAApZmZmZkjwDoAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T15:41:12.463Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:386105670:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\Views\\CustomerHome\\Index.cshtml",
-              "RelativeDocumentMoniker": "OnlineRetailStore3\\Views\\CustomerHome\\Index.cshtml",
-              "ToolTip": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\Views\\CustomerHome\\Index.cshtml",
-              "RelativeToolTip": "OnlineRetailStore3\\Views\\CustomerHome\\Index.cshtml",
-              "ViewState": "AgIAAEMAAADgMjMzM/MmwE4AAABRAAAAAAAAAA==",
+              "DocumentMoniker": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineRetailStore3\\Views\\Home\\Index.cshtml",
+              "ToolTip": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "OnlineRetailStore3\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAG4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-12T16:13:15.202Z",
+              "WhenOpened": "2026-12-14T17:30:25.004Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\Controllers\\AccountController.cs",
-              "RelativeDocumentMoniker": "OnlineRetailStore3\\Controllers\\AccountController.cs",
-              "ToolTip": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\Controllers\\AccountController.cs",
-              "RelativeToolTip": "OnlineRetailStore3\\Controllers\\AccountController.cs",
-              "ViewState": "AgIAAAgAAADIMDMzM1MwwCQAAABfAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "OnlineRetailStore3\\Controllers\\HomeController.cs",
+              "ToolTip": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "OnlineRetailStore3\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T15:38:40.649Z",
+              "WhenOpened": "2026-12-14T16:54:10.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "OnlineRetailStore3\\Controllers\\AccountController.cs",
+              "ToolTip": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "OnlineRetailStore3\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwB8AAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:41:32.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1592138264:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineRetailStore3\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "OnlineRetailStore3\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAABUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T16:34:55.671Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "dbo.Carts [Data]",
-              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/OnlineRetailStore3Db/True/SqlTable/dbo.Carts.sql",
-              "ToolTip": "dbo.Carts [Data]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-12-12T16:31:13.713Z",
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "OnlineRetailStore3\\Controllers\\AdminController.cs",
+              "ToolTip": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "OnlineRetailStore3\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA9wAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:33:54.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Views\\CustomerHome\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineRetailStore3\\Views\\CustomerHome\\Index.cshtml",
+              "ToolTip": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Views\\CustomerHome\\Index.cshtml",
+              "RelativeToolTip": "OnlineRetailStore3\\Views\\CustomerHome\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T15:24:53.004Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "dbo.Users [Data]",
-              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/OnlineRetailStore3Db/True/SqlTable/dbo.Users.sql",
-              "ToolTip": "dbo.Users [Data]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-12-12T16:31:23.51Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\Views\\Cart\\Index.cshtml",
-              "RelativeDocumentMoniker": "OnlineRetailStore3\\Views\\Cart\\Index.cshtml",
-              "ToolTip": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\Views\\Cart\\Index.cshtml",
-              "RelativeToolTip": "OnlineRetailStore3\\Views\\Cart\\Index.cshtml",
-              "ViewState": "AgIAAEoAAAAAAAAAAAAUwFkAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-12T16:05:34.131Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "OnlineRetailStore3\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\SEAVLY\\Desktop\\OnlineRetailStore1\\OnlineRetailStore3\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "OnlineRetailStore3\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA2AAAAAAAAAA==",
+              "Title": "CustomerHomeController.cs",
+              "DocumentMoniker": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Controllers\\CustomerHomeController.cs",
+              "RelativeDocumentMoniker": "OnlineRetailStore3\\Controllers\\CustomerHomeController.cs",
+              "ToolTip": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\Controllers\\CustomerHomeController.cs",
+              "RelativeToolTip": "OnlineRetailStore3\\Controllers\\CustomerHomeController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwCcAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T16:03:16.235Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "dbo.CartItem.sql",
-              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/OnlineRetailStore3Db/True/SqlTable/dbo.CartItem.sql",
-              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/OnlineRetailStore3Db/True/SqlTable/dbo.CartItem.sql",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-12-12T15:28:51.809Z"
+              "WhenOpened": "2026-12-14T15:21:16.615Z"
             }
           ]
         }

@@ -32,7 +32,7 @@ public class AccountController : Controller
                 // បញ្ជាក់ការ Login (អាចប្រើ ASP.NET Core Identity ឬ Cookie Authentication តាមតម្រូវការ)
                 if (user.Role.RoleName == "Admin")
                 {
-                    return RedirectToAction("Index", "Category", new { userId = user.UserId });
+                    return RedirectToAction("Index", "Admin", new { userId = user.UserId });
                 }
                 return RedirectToAction("Index", "CustomerHome", new { userId = user.UserId });
             }

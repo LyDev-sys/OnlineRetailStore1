@@ -14,7 +14,7 @@ namespace OnlineRetailStore3.Controllers
             _context = context;
         }
         [HttpGet]
-        public async Task<IActionResult> Index(string? searchString, int? categoryId)
+        public async Task<IActionResult> Index(string? searchString, int? categoryId, int userId)
         {
             // ទាញយកទំនិញដែលសកម្ម (IsActive == true) ភ្ជាប់ជាមួយ Category
             var productsQuery = _context.Products
@@ -37,8 +37,9 @@ namespace OnlineRetailStore3.Controllers
             var categories = await _context.Categories.Where(c => c.IsActive).ToListAsync();
             ViewBag.Categories = new SelectList(categories, "CategoryId", "CategoryName", categoryId);
             ViewBag.CurrentSearch = searchString;
-
-            return View(await productsQuery.ToListAsync());
+            ViewBag.userId = userId;
+            var product = await productsQuery.ToListAsync();
+            return View(product);
         }
     }
 }

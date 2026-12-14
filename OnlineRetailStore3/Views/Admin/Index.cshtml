@@ -1,0 +1,151 @@
+﻿@model IEnumerable<Product>
+
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container-fluid py-4">
+    <!-- ចំណងជើង និងប៊ូតុងបន្ថែមរហ័ស -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold text-dark">ផ្ទាំងគ្រប់គ្រង (Admin Dashboard)</h2>
+        <div>
+            <a asp-controller="Product" asp-action="Create" class="btn btn-primary btn-sm">
+                + បន្ថែមផលិតផលថ្មី
+            </a>
+            <a asp-controller="Category" asp-action="Create" class="btn btn-outline-secondary btn-sm">
+                + បន្ថែមប្រភេទទំនិញ
+            </a>
+        </div>
+    </div>
+
+    <!-- ផ្ទាំងសង្ខេបទិន្នន័យ (Summary Cards) -->
+    <div class="row g-3 mb-4">
+        <!-- Products Card -->
+        <div class="col-md-3">
+            <div class="card text-white bg-primary shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="card-title text-uppercase">ផលិតផលសរុប (Products)</h6>
+                    <h2 class="fw-bold mb-0">@ViewBag.TotalProducts</h2>
+                </div>
+                <div class="card-footer bg-transparent border-0">
+                    <a asp-controller="Product" asp-action="Index" class="text-white text-decoration-none small">
+                        គ្រប់គ្រងផលិតផល &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Categories Card -->
+        <div class="col-md-3">
+            <div class="card text-white bg-success shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="card-title text-uppercase">ប្រភេទទំនិញ (Categories)</h6>
+                    <h2 class="fw-bold mb-0">@ViewBag.TotalCategories</h2>
+                </div>
+                <div class="card-footer bg-transparent border-0">
+                    <a asp-controller="Category" asp-action="Index" class="text-white text-decoration-none small">
+                        គ្រប់គ្រងប្រភេទទំនិញ &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Users Card -->
+        <div class="col-md-3">
+            <div class="card text-white bg-warning shadow-sm h-100">
+                <div class="card-body text-dark">
+                    <h6 class="card-title text-uppercase">អ្នកប្រើប្រាស់ (Users)</h6>
+                    <h2 class="fw-bold mb-0">@ViewBag.TotalUsers</h2>
+                </div>
+                <div class="card-footer bg-transparent border-0">
+                    <a asp-controller="User" asp-action="Index" class="text-dark text-decoration-none small">
+                        គ្រប់គ្រងអ្នកប្រើប្រាស់ &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Roles Card -->
+        <div class="col-md-3">
+            <div class="card text-white bg-dark shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="card-title text-uppercase">តួនាទី (Roles)</h6>
+                    <h2 class="fw-bold mb-0">@ViewBag.TotalRoles</h2>
+                </div>
+                <div class="card-footer bg-transparent border-0">
+                    <a asp-controller="Role" asp-action="Index" class="text-white text-decoration-none small">
+                        គ្រប់គ្រងតួនាទី &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- តារាងផលិតផលដែលទើបបញ្ចូលថ្មីៗ -->
+    <div class="card shadow-sm">
+        <div class="card-header bg-white fw-bold">
+            ផលិតផលទើបបន្ថែមចុងក្រោយ (Recent Products)
+        </div>
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th>រូបភាព</th>
+                            <th>ឈ្មោះផលិតផល</th>
+                            <th>ប្រភេទ</th>
+                            <th>តម្លៃ</th>
+                            <th>ស្តុក</th>
+                            <th>ស្ថានភាព</th>
+                            <th>សកម្មភាព</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model != null && Model.Any())
+                        {
+                            foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>
+                                        @if (!string.IsNullOrEmpty(item.ImageUrl))
+                                        {
+                                            <img src="@item.ImageUrl" alt="@item.ProductName" style="width: 45px; height: 45px; object-fit: cover;" class="rounded" />
+                                        }
+                                        else
+                                        {
+                                            <span class="text-muted small">គ្មានរូប</span>
+                                        }
+                                    </td>
+                                    <td class="fw-semibold">@item.ProductName</td>
+                                    <td>@item.Category?.CategoryName</td>
+                                    <td>$@item.Price.ToString("N2")</td>
+                                    <td>@item.StockQuantity</td>
+                                    <td>
+                                        @if (item.IsActive)
+                                        {
+                                            <span class="badge bg-success">Active</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-secondary">Inactive</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        <a asp-controller="Product" asp-action="Edit" asp-route-id="@item.ProductId" class="btn btn-sm btn-outline-primary">កែប្រែ</a>
+                                        <a asp-controller="Product" asp-action="Details" asp-route-id="@item.ProductId" class="btn btn-sm btn-outline-info">លម្អិត</a>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="7" class="text-center py-4 text-muted">មិនទាន់មានទិន្នន័យផលិតផលនៅឡើយទេ។</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

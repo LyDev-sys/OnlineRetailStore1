@@ -24,13 +24,14 @@
                 <option value="">-- គ្រប់ប្រភេទទាំងអស់ --</option>
             </select>
         </div>
-
+        <input type="hidden" name="userId" value="@ViewBag.userId" />
         <!-- ប៊ូតុងស្វែងរក និងសម្អាត -->
         <div class="col-md-3 d-flex align-items-end gap-2">
             <button type="submit" class="btn btn-primary w-100">
                 <i class="bi bi-search"></i> ស្វែងរក
             </button>
-            <a asp-action="Index" class="btn btn-outline-secondary">សម្អាត</a>
+            <a asp-route-userId="@ViewBag.userId" asp-action="Index" class="btn btn-outline-secondary">សម្អាត</a>
+            <a asp-route-userId="@ViewBag.userId" asp-controller="Cart" asp-action="Index" class="btn btn-outline-secondary">MyCart</a>
         </div>
     </form>
 
@@ -70,23 +71,8 @@
                                 </div>
 
                                 <!-- Form សម្រាប់ Add to Cart -->
-
-
                                 <form asp-controller="Cart" asp-action="AddToCart" method="post">
-                                    
                                     <input type="hidden" name="userId" value="@userId" />
-                                    <input type="hidden" name="productId" value="@item.ProductId" />
-                                    <input type="hidden" name="quantity" value="2" />
-                                    <input type="hidden" name="unitPrice" value="@item.Price" />
-                                 
-                                    <button type="submit" class="btn btn-primary btn-sm">បញ្ចូលក្នុងកន្ត្រក</button>
-                                </form>
-
-
-
-
-                                <form asp-controller="Cart" asp-action="AddToCart" method="post">
-                                    <input type="hidden" name="userId" value="@ViewBag.UserId" />
                                     <input type="hidden" name="productId" value="@item.ProductId" />
                                     <div class="input-group">
                                         <input type="number" name="quantity" value="1" min="1" max="@item.StockQuantity"
