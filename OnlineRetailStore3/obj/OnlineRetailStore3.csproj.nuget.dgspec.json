@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "G:\\OnlineRetailStore1\\OnlineRetailStore3\\OnlineRetailStore3.csproj": {}
+    "C:\\WebProject\\OnlineRetailStore1\\OnlineRetailStore3\\OnlineRetailStore3.csproj": {}
   },
   "projects": {
-    "G:\\OnlineRetailStore1\\OnlineRetailStore3\\OnlineRetailStore3.csproj": {
+    "C:\\WebProject\\OnlineRetailStore1\\OnlineRetailStore3\\OnlineRetailStore3.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\OnlineRetailStore3.csproj",
+        "projectUniqueName": "C:\\WebProject\\OnlineRetailStore1\\OnlineRetailStore3\\OnlineRetailStore3.csproj",
         "projectName": "OnlineRetailStore3",
-        "projectPath": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\OnlineRetailStore3.csproj",
+        "projectPath": "C:\\WebProject\\OnlineRetailStore1\\OnlineRetailStore3\\OnlineRetailStore3.csproj",
         "packagesPath": "C:\\Users\\SEAVLY\\.nuget\\packages\\",
-        "outputPath": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\obj\\",
+        "outputPath": "C:\\WebProject\\OnlineRetailStore1\\OnlineRetailStore3\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "hEuScchGxrk=",
+  "dgSpecHash": "mS+iFX5LaO0=",
   "success": true,
-  "projectFilePath": "G:\\OnlineRetailStore1\\OnlineRetailStore3\\OnlineRetailStore3.csproj",
+  "projectFilePath": "C:\\WebProject\\OnlineRetailStore1\\OnlineRetailStore3\\OnlineRetailStore3.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\SEAVLY\\.nuget\\packages\\azure.core\\1.50.0\\azure.core.1.50.0.nupkg.sha512",
     "C:\\Users\\SEAVLY\\.nuget\\packages\\azure.identity\\1.17.1\\azure.identity.1.17.1.nupkg.sha512",
